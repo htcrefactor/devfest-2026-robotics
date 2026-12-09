@@ -1,7 +1,7 @@
 # Grounding Vision-Language Models in the Physical World
 
-**Hands-On Pick-and-Place with Gemini Robotics ER 2**  
-Presented on **November 28, 2026**, at [APAC AI for Science DevFest 2026](https://gdgaiforscience.github.io/devfest-program/#hyung-taik-choi).
+**Hands-On Pick-and-Place with Gemini Robotics ER 2**
+Presented on **November 28, 2026**, at [APAC AI for Science DevFest 2026](https://gdgaiforscience.github.io/devfest-program/#hyung-taik-choi) — [Watch the workshop recording on YouTube](https://www.youtube.com/watch?v=gJvghCmP3pA).
 
 This repository contains the notebook and slides from the workshop. In Google Colab, you’ll use a simulated Franka Panda arm to explore **grounding**: connecting a natural-language instruction to a location in a camera image. Gemini Robotics ER 2 proposes where to pick and place; a separate scripted controller moves the arm in PyBullet. The simulator checks whether the block actually lands in the tray. A correct prediction and a successful pick-and-place are two different results.
 
@@ -24,6 +24,7 @@ Sections 9–10 and the appendices are optional. They cover comparing thinking l
 
 ## Useful links
 
+- [Workshop recording on YouTube](https://www.youtube.com/watch?v=gJvghCmP3pA)
 - [Franka pick-and-place demo in Google AI Studio](https://aistudio.google.com/apps/bundled/robotics_franka_pick_and_place)
 - [Gemini Robotics ER overview in Google AI Studio](https://aistudio.google.com/docs/robotics-overview)
 - [Gemini Robotics ER 2 playground](https://aistudio.google.com/prompts/new_chat?model=gemini-robotics-er-2-preview)
